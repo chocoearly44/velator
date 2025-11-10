@@ -1,0 +1,37 @@
+root(C4)
+
+print {
+	expr {
+		int(8) % int(5)
+	}
+}
+
+print {
+	expr {
+		int(-8) % int(5)
+	}
+}
+
+print {
+	expr {
+		int(8) % int(-5)
+	}
+}
+
+print {
+	expr {
+		int(-8) % int(-5)
+	}
+}
+
+print {
+	expr {
+		int(11) % int(4)
+	}
+}
+
+print {
+	expr {
+		int(-11) % int(4)
+	}
+}
